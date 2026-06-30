@@ -1,0 +1,29 @@
+{
+  "name": "html-canvas",
+  "version": "0.1.0+codex.20260629122628",
+  "description": "A local HTML compositor canvas for editable visual designs made from backgrounds, HTML/CSS, and AI fusion patch metadata.",
+  "author": {
+    "name": "Codex local studio"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "HTML Canvas",
+    "shortDescription": "Compose editable HTML posters with background and fusion layers.",
+    "longDescription": "HTML Canvas is a local compositor workspace for live HTML/CSS artboards with background slots, selectable DOM nodes, fusion patch metadata, and PNG/JSON export.",
+    "developerName": "Codex local studio",
+    "category": "Productivity",
+    "capabilities": [
+      "Local web service",
+      "Editable HTML/CSS artboards",
+      "Background slots",
+      "DOM node selection",
+      "Fusion patch metadata",
+      "PNG and JSON export"
+    ],
+    "defaultPrompt": [
+      "Open the HTML Canvas poster workspace.",
+      "Create an editable HTML recruitment poster.",
+      "Turn this poster idea into editable HTML layers."
+    ]
+  }
+}

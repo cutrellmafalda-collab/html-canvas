@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vite/
+coverage/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+runtime/
+tmp/
+temp/
+.cache/
+.generated/
+generated_images/

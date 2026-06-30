@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML Canvas"
+  short_description: "Open the editable HTML compositor workspace"
+  default_prompt: "Use $html-canvas:html-canvas-open to open the HTML Canvas compositor workspace."
